@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "forkRepository": "https://github.com/retrom-project/beetle-pce-libretro",
+  "defaultBranch": "retrom/ga178f2f002b3",
+  "upstreamMirrorBranch": "master",
+  "upstreams": [
+    {
+      "role": "emulatorjs-core",
+      "repository": "https://github.com/EmulatorJS/beetle-pce-libretro",
+      "refType": "COMMIT",
+      "ref": "a178f2f002b3ec58945061424cb412dcf18b87ce",
+      "commit": "a178f2f002b3ec58945061424cb412dcf18b87ce"
+    },
+    {
+      "role": "emulatorjs-retroarch-linker",
+      "repository": "https://github.com/EmulatorJS/RetroArch",
+      "refType": "COMMIT",
+      "ref": "6dd4353937ef48b6ec0bfbdbb15d1c5992d86927",
+      "commit": "6dd4353937ef48b6ec0bfbdbb15d1c5992d86927"
+    }
+  ],
+  "adapterAbi": "emulatorjs-state-v1",
+  "releaseTagPattern": "^retrom-core-ga178f2f002b3-r[1-9][0-9]*(-rc\\.[1-9][0-9]*)?$",
+  "releaseAssets": [
+    "mednafen_pce-wasm.data",
+    "COPYING",
+    "source.tar.gz",
+    "rpg-runtime-release.json"
+  ]
+}
